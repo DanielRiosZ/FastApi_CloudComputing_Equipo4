@@ -1,0 +1,27 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Modelo guardado y datos descargados
+saved_model/
+data/
+
+# Kaggle credentials en config 
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store

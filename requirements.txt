@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+accelerate
+scikit-learn
+pandas
+kagglehub
+pydantic
