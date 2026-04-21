@@ -4,7 +4,7 @@ venv/
 
 # Modelo guardado y datos descargados
 saved_model/
-data/
+#data/
 
 # Kaggle credentials en config 
 config.json
